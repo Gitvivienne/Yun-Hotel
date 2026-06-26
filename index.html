@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>云澜酒店 | 城市静谧度假居所</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="主导航">
+      <a class="brand" href="#" aria-label="云澜酒店首页">
+        <span class="brand-mark" aria-hidden="true">YL</span>
+        <span>云澜酒店</span>
+      </a>
+      <nav class="nav-links" aria-label="页面导航">
+        <a href="#rooms">客房</a>
+        <a href="#dining">餐饮</a>
+        <a href="#experience">体验</a>
+        <a href="#contact">联系</a>
+      </nav>
+      <a class="header-action" href="#booking">预订</a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <picture>
+          <source
+            media="(max-width: 720px)"
+            srcset="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=80"
+          />
+          <img
+            class="hero-image"
+            src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1800&q=85"
+            alt="酒店泳池、棕榈树和现代建筑"
+          />
+        </picture>
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">城市中心 · 度假气息 · 细致服务</p>
+          <h1 id="hero-title">云澜酒店</h1>
+          <p class="hero-copy">
+            在繁华街区与安静庭院之间，住进一处明亮、舒适、节奏刚刚好的停留地。
+          </p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#booking">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M8 2v3M16 2v3M3.5 9.5h17M5.5 5h13A2.5 2.5 0 0 1 21 7.5v11A2.5 2.5 0 0 1 18.5 21h-13A2.5 2.5 0 0 1 3 18.5v-11A2.5 2.5 0 0 1 5.5 5Z" />
+              </svg>
+              查询房态
+            </a>
+            <a class="secondary-button" href="#rooms">浏览客房</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="booking" class="booking-band" aria-label="预订查询">
+        <form class="booking-form">
+          <label>
+            入住日期
+            <input type="date" name="checkin" />
+          </label>
+          <label>
+            离店日期
+            <input type="date" name="checkout" />
+          </label>
+          <label>
+            入住人数
+            <select name="guests">
+              <option>2 位成人</option>
+              <option>1 位成人</option>
+              <option>2 位成人，1 位儿童</option>
+              <option>家庭入住</option>
+            </select>
+          </label>
+          <button type="submit">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m21 21-4.3-4.3M10.8 18a7.2 7.2 0 1 1 0-14.4 7.2 7.2 0 0 1 0 14.4Z" />
+            </svg>
+            搜索
+          </button>
+        </form>
+      </section>
+
+      <section id="rooms" class="section rooms-section" aria-labelledby="rooms-title">
+        <div class="section-heading">
+          <p class="eyebrow dark">精选客房</p>
+          <h2 id="rooms-title">为不同旅程准备的空间</h2>
+          <p>从短暂停留到从容度假，每间房都保留自然采光、柔软床品和安静的工作角。</p>
+        </div>
+
+        <div class="room-grid">
+          <article class="room-card">
+            <img
+              src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=80"
+              alt="带落地窗的高级大床房"
+            />
+            <div class="room-card-body">
+              <h3>澜景大床房</h3>
+              <p>42 平方米，城市景观，独立浴缸。</p>
+              <span>¥ 880 起 / 晚</span>
+            </div>
+          </article>
+          <article class="room-card">
+            <img
+              src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=80"
+              alt="现代套房客厅和卧室"
+            />
+            <div class="room-card-body">
+              <h3>庭院套房</h3>
+              <p>68 平方米，独立会客区，私享阳台。</p>
+              <span>¥ 1,680 起 / 晚</span>
+            </div>
+          </article>
+          <article class="room-card">
+            <img
+              src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=900&q=80"
+              alt="双床客房与温暖灯光"
+            />
+            <div class="room-card-body">
+              <h3>云舒双床房</h3>
+              <p>45 平方米，双人同行，静音办公区。</p>
+              <span>¥ 1,120 起 / 晚</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="dining" class="split-section" aria-labelledby="dining-title">
+        <div class="split-media">
+          <img
+            src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80"
+            alt="酒店餐厅餐桌与精致餐点"
+          />
+        </div>
+        <div class="split-copy">
+          <p class="eyebrow dark">餐饮</p>
+          <h2 id="dining-title">清晨到夜晚，都有妥帖的一餐</h2>
+          <p>
+            全日餐厅供应本地时令食材，酒廊提供轻食、茶饮和夜间小酌。商务会面、纪念日晚餐或独处片刻，都能找到合适的位置。
+          </p>
+          <div class="feature-list" aria-label="餐饮特色">
+            <span>全日早餐</span>
+            <span>露台酒廊</span>
+            <span>私人包间</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section experience-section" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <p class="eyebrow dark">酒店体验</p>
+          <h2 id="experience-title">把停留变成真正的休息</h2>
+        </div>
+        <div class="experience-grid">
+          <article>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 14c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2M4 19c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2M12 4v5M8.5 7.5h7" />
+            </svg>
+            <h3>恒温泳池</h3>
+            <p>晨间游泳、傍晚放松，全年开放。</p>
+          </article>
+          <article>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7 21h10M12 17v4M6 3h12v7a6 6 0 0 1-12 0V3ZM4 7H2v2a4 4 0 0 0 4 4M20 7h2v2a4 4 0 0 1-4 4" />
+            </svg>
+            <h3>健身与水疗</h3>
+            <p>器械训练、芳香护理与舒缓按摩。</p>
+          </article>
+          <article>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 20V8.5A2.5 2.5 0 0 1 6.5 6H20v14H4ZM8 6V4h8v2M8 11h8M8 15h5" />
+            </svg>
+            <h3>会议空间</h3>
+            <p>灵活会场配置，适合发布会与私享沙龙。</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact" class="site-footer">
+      <div>
+        <a class="brand footer-brand" href="#">
+          <span class="brand-mark" aria-hidden="true">YL</span>
+          <span>云澜酒店</span>
+        </a>
+        <p>杭州市滨江区望江路 88 号</p>
+      </div>
+      <div class="footer-links">
+        <a href="tel:+8657188886666">+86 571 8888 6666</a>
+        <a href="mailto:stay@yunlan.example">stay@yunlan.example</a>
+      </div>
+    </footer>
+  </body>
+</html>
